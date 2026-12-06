@@ -1,0 +1,127 @@
+﻿record_id,institution,inst_group,report_name,release_type,release_date,target_year,period,basis,value,source_url,source_page,evidence_quote,grade,status,supersedes,drivers,collected_at,note
+ADB-2026-09-23-2026-Y,ADB,보조,ADO September 2026,정기,2026-09-23,2026,연간,전년대비,3.2,https://www.korea.net/NewsFocus/Business/view?articleId=300111,,ADB raises forecast for Korea's growth rate to 3.2%,B,확정,,,2026-12-06,보조기관
+ADB-2026-09-23-2027-Y,ADB,보조,ADO September 2026,정기,2026-09-23,2027,연간,전년대비,,https://www.koreatimes.co.kr/economy/20260923/adb-raises-koreas-2026-growth-forecast-to-32,,2027 growth outlook ... to 2.3 percent,C,미확인,,,2026-12-06,단일 언론(2.3%)만 확인
+IMF-2024-01-30-2024-Y,IMF,핵심,WEO Update Jan 2024,중간,2024-01-30,2024,연간,전년대비,2.3,https://www.koreatimes.co.kr/amp/business/banking-finance/20240130/imf-revises-up-koreas-2024-growth-forecast-to-23,,IMF revises up Korea's 2024 growth forecast to 2.3%,B,확정,,,2026-12-06,newdaily 교차
+IMF-2024-01-30-2025-Y,IMF,핵심,WEO Update Jan 2024,중간,2024-01-30,2025,연간,전년대비,2.3,https://biz.newdaily.co.kr/site/data/html/2024/04/16/2024041600346.amp.html,,내년 성장률 전망치 역시 기존의 2.3%를 유지했다,C,확정,,,2026-12-06,4월 보도로 1월값 확인
+IMF-2024-04-16-2024-Y,IMF,핵심,WEO Apr 2024,정기,2024-04-16,2024,연간,전년대비,2.3,https://www.korea.kr/news/policyNewsView.do?newsId=148928258,,올해 한국 경제 성장률을 지난 1월 전망과 동일한 2.3%로 예측,B,확정,,,2026-12-06,정책브리핑
+IMF-2024-04-16-2025-Y,IMF,핵심,WEO Apr 2024,정기,2024-04-16,2025,연간,전년대비,2.3,https://biz.newdaily.co.kr/site/data/html/2024/04/16/2024041600346.amp.html,,내년 성장률 전망치 역시 기존의 2.3%를 유지,C,확정,,,2026-12-06,kukinews 교차
+IMF-2024-07-16-2024-Y,IMF,핵심,WEO Update Jul 2024,중간,2024-07-16,2024,연간,전년대비,2.5,https://www.newsis.com/view/NISX20240716_0002813422,,IMF 올해 韓 경제성장률 2.3→2.5%,C,확정,,,2026-12-06,서울신문·연합 교차
+IMF-2024-07-16-2025-Y,IMF,핵심,WEO Update Jul 2024,중간,2024-07-16,2025,연간,전년대비,2.2,https://www.newsis.com/view/NISX20240716_0002813422,,내년엔 소폭 낮춘 2.2%,C,확정,,,2026-12-06,newdaily 교차
+IMF-2024-10-22-2024-Y,IMF,핵심,WEO Oct 2024,정기,2024-10-22,2024,연간,전년대비,2.5,https://www.fnnews.com/news/202410221632207737,,올해·내년 경제 성장률을 각각 2.5% 2.2%로 전망,C,확정,,,2026-12-06,newsis 교차
+IMF-2024-10-22-2025-Y,IMF,핵심,WEO Oct 2024,정기,2024-10-22,2025,연간,전년대비,2.2,https://www.fnnews.com/news/202410221632207737,,올해·내년 경제 성장률을 각각 2.5% 2.2%로 전망,C,확정,,,2026-12-06,asiae 교차
+IMF-2024-11-20-2024-Y,IMF,핵심,Article IV 2024 (협의단 결과),Article IV,2024-11-20,2024,연간,전년대비,2.2,https://www.newsis.com/view/NISX20241120_0002966229,,IMF 韓 성장률 2.5→2.2% 낮춰,C,확정,,,2026-12-06,daum 교차
+IMF-2024-11-20-2025-Y,IMF,핵심,Article IV 2024 (협의단 결과),Article IV,2024-11-20,2025,연간,전년대비,2.0,https://www.newsis.com/view/NISX20241120_0002966229,,내년 성장률도 2.0%로 낮췄다,C,확정,,,2026-12-06,daum 교차
+IMF-2025-01-17-2025-Y,IMF,핵심,WEO Update Jan 2025,중간,2025-01-17,2025,연간,전년대비,2.0,https://www.newsis.com/view/NISX20250117_0003036447,,IMF 韓 성장률 전망 2.2→2.0% 하향,C,확정,,,2026-12-06,Korea Times 교차
+IMF-2025-01-17-2026-Y,IMF,핵심,WEO Update Jan 2025,중간,2025-01-17,2026,연간,전년대비,2.1,https://www.newsis.com/view/NISX20250117_0003036447,,내년은 2.1% 예측,C,확정,,,2026-12-06,asiae 교차
+IMF-2025-02-07-2025-Y,IMF,핵심,Article IV 2024 (이사회),Article IV,2025-02-07,2025,연간,전년대비,2.0,https://www.newsis.com/view/NISX20250207_0003057783,,올해 성장률 전망치 2.0%는 지난달 WEO와 동일,C,확정,,,2026-12-06,etoday 교차
+IMF-2025-04-22-2025-Y,IMF,핵심,WEO Apr 2025,정기,2025-04-22,2025,연간,전년대비,1.0,https://mobile.newsis.com/view/NISX20250422_0003149640,,IMF 올해 韓 경제성장률 2.0→1.0% 하향,C,확정,,,2026-12-06,연합·YTN 교차
+IMF-2025-04-22-2026-Y,IMF,핵심,WEO Apr 2025,정기,2025-04-22,2026,연간,전년대비,1.4,https://www.newsis.com/view/NISX20250422_0003149247,,2026년 성장률 전망치는 2.1%에서 1.4%로 하향,C,확정,,,2026-12-06,후속보도 교차
+IMF-2025-07-29-2025-Y,IMF,핵심,WEO Update Jul 2025,중간,2025-07-29,2025,연간,전년대비,0.8,https://www.newsis.com/view/NISX20250729_0003271190,,韓 전망치만 더 낮췄다…1.0→0.8%,C,확정,,,2026-12-06,SBS 교차
+IMF-2025-07-29-2026-Y,IMF,핵심,WEO Update Jul 2025,중간,2025-07-29,2026,연간,전년대비,1.8,https://www.kbmaeil.com/article/20250730500042,,2026년 성장률은 1.8%로 0.4%p 상향,C,확정,,,2026-12-06,10월 보도 교차
+IMF-2025-09-24-2025-Y,IMF,핵심,Article IV 2025 (협의단 결과),Article IV,2025-09-24,2025,연간,전년대비,0.9,https://www.newsis.com/view/NISX20250924_0003341465,,IMF 韓 성장률 0.9% 전망,C,확정,,,2026-12-06,imaeil 교차
+IMF-2025-09-24-2026-Y,IMF,핵심,Article IV 2025 (협의단 결과),Article IV,2025-09-24,2026,연간,전년대비,1.8,https://www.newsis.com/view/NISX20250924_0003341465,,내년 성장률은 지난번 전망치와 같은 1.8%,C,확정,,,2026-12-06,imaeil 교차
+IMF-2025-10-14-2025-Y,IMF,핵심,WEO Oct 2025,정기,2025-10-14,2025,연간,전년대비,0.9,https://www.newsis.com/view/NISX20251014_0003362588,,IMF 올해 韓 성장률 0.8%→0.9%,C,확정,,,2026-12-06,dailian 교차
+IMF-2025-10-14-2026-Y,IMF,핵심,WEO Oct 2025,정기,2025-10-14,2026,연간,전년대비,1.8,https://www.heraldk.com/article/2025101405000026434,,올해 0.9% 성장 전망…내년에는 1.8% 반등,C,확정,,,2026-12-06,taxtimes 교차
+IMF-2025-11-24-2025-Y,IMF,핵심,Article IV 2025 (이사회),Article IV,2025-11-24,2025,연간,전년대비,0.9,https://biz.newdaily.co.kr/site/data/html/2025/11/24/2025112400263.amp.html,,지난달 세계경제전망 성장률과 동일,C,확정,,,2026-12-06,newsis 교차
+IMF-2025-11-24-2026-Y,IMF,핵심,Article IV 2025 (이사회),Article IV,2025-11-24,2026,연간,전년대비,1.8,https://www.newsis.com/view/NISX20251124_0003414410,,IMF 내년 韓 1.8% 성장 전망,C,확정,,,2026-12-06,SBS 교차
+IMF-2026-01-19-2026-Y,IMF,핵심,WEO Update Jan 2026,중간,2026-01-19,2026,연간,전년대비,1.9,https://www.newsis.com/view/NISX20260119_0003481597,,IMF 韓 올해 경제성장률 1.9%로 상향,C,확정,,,2026-12-06,etoday 교차
+IMF-2026-01-19-2027-Y,IMF,핵심,WEO Update Jan 2026,중간,2026-01-19,2027,연간,전년대비,2.1,https://www.newsis.com/view/NISX20260414_0003591020,,올해와 내년 전망치 모두 지난 1월 보고서와 같은 수준,C,확정,,,2026-12-06,hankyung 교차
+IMF-2026-04-14-2026-Y,IMF,핵심,WEO Apr 2026,정기,2026-04-14,2026,연간,전년대비,1.9,https://www.korea.kr/news/policyNewsView.do?newsId=148973388,,올해 실질 GDP 성장률을 지난 1월과 같은 1.9%로 제시,B,확정,,,2026-12-06,정책브리핑
+IMF-2026-04-14-2027-Y,IMF,핵심,WEO Apr 2026,정기,2026-04-14,2027,연간,전년대비,2.1,https://www.newsis.com/view/NISX20260414_0003591020,,내년 경제성장률을 2.1%로 전망,C,확정,,,2026-12-06,서울신문 교차
+IMF-2026-07-08-2026-Y,IMF,핵심,WEO Update Jul 2026,중간,2026-07-08,2026,연간,전년대비,2.6,https://hankyung.com/article/2026070839067,,IMF 올해 한국 성장률 2.6%로 상향,C,확정,,,2026-12-06,mtn·fnnews 교차
+IMF-2026-07-08-2027-Y,IMF,핵심,WEO Update Jul 2026,중간,2026-07-08,2027,연간,전년대비,2.5,https://v.daum.net/v/H5WIWKNdrS,,2027년은 0.4%포인트 상향된 2.5%로 전망,C,확정,,,2026-12-06,예시 보고서 교차
+IMF-2026-10-13-2026-Y,IMF,핵심,WEO Oct 2026,정기,2026-10-13,2026,연간,전년대비,3.3,https://eiec.kdi.re.kr/policy/materialView.do?num=288022,,’26년 성장률을 7월 대비 +0.7%p 상향한 3.3%,B,확정,,,2026-12-06,재정경제부 보도자료(KDI 경제정보센터 게재)
+IMF-2026-10-13-2027-Y,IMF,핵심,WEO Oct 2026,정기,2026-10-13,2027,연간,전년대비,2.8,https://eiec.kdi.re.kr/policy/materialView.do?num=288022,,내년은 0.3%p 상향된 2.8%,B,확정,,,2026-12-06,재정경제부 보도자료
+IMF-2026-11-17-2026-Y,IMF,핵심,Article IV 2026 (협의단 결과),Article IV,2026-11-17,2026,연간,전년대비,3.9,https://eiec.kdi.re.kr/policy/materialView.do?num=289696,,실질 GDP 성장률이 2026년 3.9%로 상승할 전망,B,확정,,,2026-12-06,재정경제부 보도자료(2026.11.17)
+IMF-2026-11-17-2027-Y,IMF,핵심,Article IV 2026 (협의단 결과),Article IV,2026-11-17,2027,연간,전년대비,3.3,https://eiec.kdi.re.kr/policy/materialView.do?num=289696,,2027년에도 3.3% 견조한 성장세,B,확정,,,2026-12-06,재정경제부 보도자료
+KDI-2024-02-14-2024-Y,KDI,핵심,KDI 경제전망 수정(2024.2),수정,2024-02-14,2024,연간,전년대비,2.2,https://www.kdi.re.kr/research/economy?pub_no=18214,,기존 전망과 동일하게 2.2% 성장할 것으로 전망,B,확정,,,2026-12-06,KDI 원문 페이지
+KDI-2024-02-14-2025-Y,KDI,핵심,KDI 경제전망 수정(2024.2),수정,2024-02-14,2025,연간,전년대비,,https://www.kdi.re.kr/research/economy?pub_no=18214,,,,해당없음,,,2026-12-06,2월 수정전망은 당해연도만 제시(검색 결과에 익년 수치 없음)
+KDI-2024-05-16-2024-Y,KDI,핵심,KDI 경제전망 2024 상반기,정기,2024-05-16,2024,연간,전년대비,2.6,https://www.newsis.com/view/NISX20240516_0002736596,,KDI 韓 성장률 2.2→2.6% 상향,C,확정,,,2026-12-06,세계·프레시안 교차
+KDI-2024-05-16-2025-Y,KDI,핵심,KDI 경제전망 2024 상반기,정기,2024-05-16,2025,연간,전년대비,2.1,https://www.newsis.com/view/NISX20240516_0002736596,,내년에는 수출 증가세가 조정되면서 2.1% 성장할 전망,C,확정,,,2026-12-06,2024.11 보도 교차
+KDI-2024-08-08-2024-Y,KDI,핵심,KDI 경제전망 수정(2024.8),수정,2024-08-08,2024,연간,전년대비,2.5,https://www.koreatimes.co.kr/economy/20240808/kdi-cuts-2024-economic-growth-outlook-for-korea-to-25,,KDI cuts 2024 economic growth outlook for Korea to 2.5%,B,확정,,,2026-12-06,korea.kr 교차
+KDI-2024-08-08-2025-Y,KDI,핵심,KDI 경제전망 수정(2024.8),수정,2024-08-08,2025,연간,전년대비,2.1,https://www.newsis.com/view/NISX20241112_0002955750,,지난 8월 2.1% 전망에서 0.1%p 낮췄다,C,확정,,,2026-12-06,11월 보도로 확인
+KDI-2024-11-12-2024-Y,KDI,핵심,KDI 경제전망 2024 하반기,정기,2024-11-12,2024,연간,전년대비,2.2,https://www.newsis.com/view/NISX20241112_0002955750,,KDI 올해 성장률 2.5→2.2% 하향,C,확정,,,2026-12-06,fnnews 교차
+KDI-2024-11-12-2025-Y,KDI,핵심,KDI 경제전망 2024 하반기,정기,2024-11-12,2025,연간,전년대비,2.0,https://mobile.newsis.com/view/NISX20241112_0002955750,,내년도 2.0%,C,확정,,,2026-12-06,fnnews 교차
+KDI-2025-02-11-2025-Y,KDI,핵심,KDI 경제전망 수정(2025.2),수정,2025-02-11,2025,연간,전년대비,1.6,https://www.kdi.re.kr/research/economy?pub_no=18617,,올 성장률 전망치 2.0→1.6%,B,확정,,,2026-12-06,KDI 원문·newsis·YTN
+KDI-2025-02-11-2026-Y,KDI,핵심,KDI 경제전망 수정(2025.2),수정,2025-02-11,2026,연간,전년대비,,https://www.kdi.re.kr/research/economy?pub_no=18617,,,,해당없음,,,2026-12-06,2월 수정전망은 당해연도만 제시
+KDI-2025-05-14-2025-H1,KDI,핵심,KDI 경제전망 2025 상반기,정기,2025-05-14,2025,상반기,전년동기대비,,https://www.newsis.com/view/NISX20250514_0003174790,,상반기 0.3% 하반기 1.3%,C,미확인,,,2026-12-06,단일 언론
+KDI-2025-05-14-2025-Y,KDI,핵심,KDI 경제전망 2025 상반기,정기,2025-05-14,2025,연간,전년대비,0.8,https://www.newsis.com/view/NISX20250514_0003174790,,KDI 올해 성장률 전망 1.6%→0.8% 하향,C,확정,,,2026-12-06,세계·SBS 교차
+KDI-2025-05-14-2025-H2,KDI,핵심,KDI 경제전망 2025 상반기,정기,2025-05-14,2025,하반기,전년동기대비,,https://www.newsis.com/view/NISX20250514_0003174790,,상반기 0.3% 하반기 1.3%,C,미확인,,,2026-12-06,단일 언론
+KDI-2025-05-14-2026-Y,KDI,핵심,KDI 경제전망 2025 상반기,정기,2025-05-14,2026,연간,전년대비,1.6,https://www.newsis.com/view/NISX20250514_0003174790,,2026년 성장률은 1.6%,C,확정,,,2026-12-06,2025.8 보도 교차
+KDI-2025-08-12-2025-Y,KDI,핵심,KDI 경제전망 수정(2025.8),수정,2025-08-12,2025,연간,전년대비,0.8,https://www.newsis.com/view/NISX20250812_0003287040,,KDI 올해 성장률 전망치 0.8% 유지,C,확정,,,2026-12-06,데일리안·뉴스1 교차
+KDI-2025-08-12-2026-Y,KDI,핵심,KDI 경제전망 수정(2025.8),수정,2025-08-12,2026,연간,전년대비,1.6,https://www.dailian.co.kr/news/view/1534839,,올해 0.8%...내년 1.6% 전망,C,확정,,,2026-12-06,newsis 교차
+KDI-2025-11-11-2025-Y,KDI,핵심,KDI 경제전망 2025 하반기,정기,2025-11-11,2025,연간,전년대비,0.9,https://www.newsis.com/view/NISX20251111_0003397766,,KDI 올해 0.9%·내년 1.8% 성장 전망,C,확정,,,2026-12-06,newsis 2건·KDI 영문
+KDI-2025-11-11-2026-Y,KDI,핵심,KDI 경제전망 2025 하반기,정기,2025-11-11,2026,연간,전년대비,1.8,https://mobile.newsis.com/view/NISX20251111_0003398776,,올해 0.9% 내년 1.8%,C,확정,,,2026-12-06,newsis 2건
+KDI-2026-02-11-2026-Y,KDI,핵심,KDI 경제전망 수정(2026.2),수정,2026-02-11,2026,연간,전년대비,1.9,https://www.korea.kr/news/policyNewsView.do?newsId=156744220,,2025년(1.0%)보다 높은 1.9% 정도 성장할 전망,B,확정,,,2026-12-06,정책브리핑·KDI 원문
+KDI-2026-02-11-2027-Y,KDI,핵심,KDI 경제전망 수정(2026.2),수정,2026-02-11,2027,연간,전년대비,,https://www.kdi.re.kr/research/economy?pub_no=19077,,,,미확인,,,2026-12-06,검색 결과에 2027년 수치 없음(당해연도만 제시했을 가능성)
+KDI-2026-05-13-2026-H1,KDI,핵심,KDI 경제전망 2026 상반기,정기,2026-05-13,2026,상반기,전년동기대비,,https://biz.sbs.co.kr/amp/article/20000309997,,상반기 3.1% 하반기 1.9%,C,미확인,,,2026-12-06,단일 언론
+KDI-2026-05-13-2026-Y,KDI,핵심,KDI 경제전망 2026 상반기,정기,2026-05-13,2026,연간,전년대비,2.5,https://www.kdi.re.kr/research/economy,,2026년에 2.5% 정도 성장한 후 2027년에도 1.7%,B,확정,,,2026-12-06,KDI 원문·한경 교차
+KDI-2026-05-13-2026-H2,KDI,핵심,KDI 경제전망 2026 상반기,정기,2026-05-13,2026,하반기,전년동기대비,,https://biz.sbs.co.kr/amp/article/20000309997,,상반기 3.1% 하반기 1.9%,C,미확인,,,2026-12-06,단일 언론
+KDI-2026-05-13-2027-Y,KDI,핵심,KDI 경제전망 2026 상반기,정기,2026-05-13,2027,연간,전년대비,1.7,https://www.kdi.re.kr/research/economy,,2027년에도 1.7% 수준의 성장,B,확정,,,2026-12-06,KDI 원문
+KDI-2026-08-19-2026-Y,KDI,핵심,KDI 경제전망 수정(2026.8),수정,2026-08-19,2026,연간,전년대비,3.2,https://www.kdi.re.kr/research/economy?pub_no=19259,,2026년 3.2% 2027년 2.2% 성장,B,확정,,,2026-12-06,KDI 원문·Korea Times
+KDI-2026-08-19-2027-Y,KDI,핵심,KDI 경제전망 수정(2026.8),수정,2026-08-19,2027,연간,전년대비,2.2,https://www.kdi.re.kr/research/economy?pub_no=19259,,2026년 3.2% 2027년 2.2% 성장,B,확정,,,2026-12-06,KDI 원문
+KDI-2026-11-18-2026-Y,KDI,핵심,KDI 경제전망 2026 하반기,정기,2026-11-18,2026,연간,전년대비,3.8,https://www.kdi.re.kr/research/economy?pub_no=19321,,2026년(3.8%)에 이어 2027년에도 3.9%,B,확정,,,2026-12-06,KDI 원문·Korea Times·중앙
+KDI-2026-11-18-2027-Y,KDI,핵심,KDI 경제전망 2026 하반기,정기,2026-11-18,2027,연간,전년대비,3.9,https://www.kdi.re.kr/research/economy?pub_no=19321,,2027년에도 3.9%의 높은 성장률을 기록할 전망,B,확정,,,2026-12-06,KDI 원문
+OECD-2024-02-05-2024-Y,OECD,핵심,Interim EO Feb 2024,중간,2024-02-05,2024,연간,전년대비,2.2,https://www.koreatimes.co.kr/business/banking-finance/20240205/oecd-revises-down-koreas-2024-growth-outlook-to-22,,OECD cut its 2024 growth forecast for Korea to 2.2 percent,C,확정,,,2026-12-06,Asiae 교차
+OECD-2024-02-05-2025-Y,OECD,핵심,Interim EO Feb 2024,중간,2024-02-05,2025,연간,전년대비,,https://www.asiae.co.kr/en/article/2024020519083418722,,2.2% this year and 2.1% next year,C,미확인,,,2026-12-06,단일 언론(2.1%)만 확인 — 교차 확인 실패
+OECD-2024-05-02-2024-Y,OECD,핵심,EO 2024-1,정기,2024-05-02,2024,연간,전년대비,2.6,https://m.korea.kr/news/policyNewsView.do?newsId=148931352,,5월 2일 발표한 경제전망에서 2.2%에서 2.6%로 상향,B,확정,,,2026-12-06,KED Global 교차
+OECD-2024-05-02-2025-Y,OECD,핵심,EO 2024-1,정기,2024-05-02,2025,연간,전년대비,2.2,https://www.kedglobal.com/newsView/ked202405020014,,2.6% in 2024 and moderate to 2.2% in 2025,C,확정,,,2026-12-06,Korea Times 교차
+OECD-2024-09-25-2024-Y,OECD,핵심,Interim EO Sep 2024,중간,2024-09-25,2024,연간,전년대비,2.5,https://oecd.mofa.go.kr/oecd-en/brd/m_27606/view.do?seq=30,,trimmed its Korea growth forecast by 0.1pp to 2.5%,B,확정,,,2026-12-06,주OECD대표부
+OECD-2024-09-25-2025-Y,OECD,핵심,Interim EO Sep 2024,중간,2024-09-25,2025,연간,전년대비,2.2,https://oecd.mofa.go.kr/oecd-en/brd/m_27606/view.do?seq=30,,2025 rate holding steady at 2.2%,B,확정,,,2026-12-06,주OECD대표부
+OECD-2024-12-04-2024-Y,OECD,핵심,EO 2024-2,정기,2024-12-04,2024,연간,전년대비,2.3,https://www.newsis.com/view/NISX20241204_0002984321,,韓경제 성장률 전망 2.5→2.3%…비상계엄 사태 미반영,C,확정,,,2026-12-06,etoday 교차
+OECD-2024-12-04-2025-Y,OECD,핵심,EO 2024-2,정기,2024-12-04,2025,연간,전년대비,2.1,https://www.etoday.co.kr/news/view/2425936,,내년도 2.1%도 낮춰,C,확정,,,2026-12-06,newsis 교차
+OECD-2024-12-04-2026-Y,OECD,핵심,EO 2024-2,정기,2024-12-04,2026,연간,전년대비,2.1,https://www.newsis.com/view/NISX20241204_0002984321,,2025년과 2026년에는 각각 2.1% 성장,C,확정,,,2026-12-06,2025.3 보도(2026 2.1→2.2)와 정합
+OECD-2025-03-17-2025-Y,OECD,핵심,Interim EO Mar 2025,중간,2025-03-17,2025,연간,전년대비,1.5,https://www.newsis.com/view/NISX20250317_0003101962,,OECD 韓 성장률 0.6%p 낮춘 1.5%,C,확정,,,2026-12-06,Korea Times 교차
+OECD-2025-03-17-2026-Y,OECD,핵심,Interim EO Mar 2025,중간,2025-03-17,2026,연간,전년대비,2.2,https://www.newsis.com/view/NISX20250317_0003101962,,내년 성장률은 기존(2.1%)에서 0.1%p 높아졌다,C,확정,,,2026-12-06,2025.6 보도(유지 2.2)와 정합
+OECD-2025-06-03-2025-Y,OECD,핵심,EO 2025-1,정기,2025-06-03,2025,연간,전년대비,1.0,https://www.oecd.org/en/publications/2025/06/oecd-economic-outlook-volume-2025-issue-1_1fd979a8/full-report/korea_0e33c21e.html,,GDP growth is projected to weaken to 1.0% in 2025,A,확정,,,2026-12-06,OECD 국가노트
+OECD-2025-06-03-2026-Y,OECD,핵심,EO 2025-1,정기,2025-06-03,2026,연간,전년대비,2.2,https://www.oecd.org/en/publications/2025/06/oecd-economic-outlook-volume-2025-issue-1_1fd979a8/full-report/korea_0e33c21e.html,,before picking up to 2.2% in 2026,A,확정,,,2026-12-06,OECD 국가노트
+OECD-2025-09-23-2025-Y,OECD,핵심,Interim EO Sep 2025,중간,2025-09-23,2025,연간,전년대비,1.0,https://biz.sbs.co.kr/amp/article/20000261625,,OECD 올해 韓 성장률 1.0% 유지,C,확정,,,2026-12-06,Asiae 교차
+OECD-2025-09-23-2026-Y,OECD,핵심,Interim EO Sep 2025,중간,2025-09-23,2026,연간,전년대비,2.2,https://biz.sbs.co.kr/amp/article/20000261783,,내년 2.2% 성장,C,확정,,,2026-12-06,2025.12 보도 교차
+OECD-2025-12-02-2025-Y,OECD,핵심,EO 2025-2,정기,2025-12-02,2025,연간,전년대비,1.0,https://www.koreatimes.co.kr/economy/20251202/oecd-maintains-s-koreas-2025-growth-outlook-at-1-projects-improvement-in-2026,,OECD maintains S. Korea's 2025 growth outlook at 1%,C,확정,,,2026-12-06,newsis 교차
+OECD-2025-12-02-2026-Y,OECD,핵심,EO 2025-2,정기,2025-12-02,2026,연간,전년대비,2.1,https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2025-issue-2_9f653ca1-en/full-report/korea_8da809e8,,GDP growth projection: 2.1% in 2026 and 2027,A,확정,,,2026-12-06,OECD 국가노트
+OECD-2025-12-02-2027-Y,OECD,핵심,EO 2025-2,정기,2025-12-02,2027,연간,전년대비,2.1,https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2025-issue-2_9f653ca1-en/full-report/korea_8da809e8,,GDP growth projection: 2.1% in 2026 and 2027,A,확정,,,2026-12-06,OECD 국가노트
+OECD-2026-03-26-2026-Y,OECD,핵심,Interim EO Mar 2026,중간,2026-03-26,2026,연간,전년대비,1.7,https://mobile.newsis.com/view/NISX20260326_0003565820,,올해 한국 성장률 전망 2.1%→1.7% 대폭 낮춰,C,확정,,,2026-12-06,한경 교차
+OECD-2026-03-26-2027-Y,OECD,핵심,Interim EO Mar 2026,중간,2026-03-26,2027,연간,전년대비,2.1,https://www.hankyung.com/article/2026032697311,,2027년 한국의 경제성장률은 2.1%,C,확정,,,2026-12-06,Korea Times(6월 1.9는 3월 대비 -0.2) 정합
+OECD-2026-06-03-2026-Y,OECD,핵심,EO 2026-1,정기,2026-06-03,2026,연간,전년대비,2.6,https://www.newsis.com/view/NISX20260603_0003654577,,OECD 성장 전망 1.7→2.6%,C,확정,,,2026-12-06,서울경제·중앙 교차
+OECD-2026-06-03-2027-Y,OECD,핵심,EO 2026-1,정기,2026-06-03,2027,연간,전년대비,1.9,https://www.koreajoongangdaily.com/business/oecd-growth-forecast-for-korea-soars-to-26-on-chip-exports/12597623,,For 2027 the OECD forecast growth to slow to 1.9 percent,C,확정,,,2026-12-06,Korea Times 교차
+OECD-2026-09-23-2026-Y,OECD,핵심,Interim EO Sep 2026,중간,2026-09-23,2026,연간,전년대비,3.7,https://www.koreatimes.co.kr/economy/20260923/oecd-raises-koreas-2026-growth-forecast-to-37,,OECD raised Korea's 2026 growth forecast to 3.7 percent,C,확정,,,2026-12-06,MTN·inews24 교차
+OECD-2026-09-23-2027-Y,OECD,핵심,Interim EO Sep 2026,중간,2026-09-23,2027,연간,전년대비,2.6,https://www.hankyung.com/article/202609234162Y,,올해 3.7% 내년 2.6% 성장,C,확정,,,2026-12-06,Korea Times 교차
+OECD-2026-12-04-2026-Y,OECD,핵심,EO 2026-2,정기,2026-12-04,2026,연간,전년대비,3.8,https://www.g-enews.com/article/General-News/2026/12/202612041947311510a6e8311f64_1,,올해 2.6%→3.8% 내년 3.1%로 상향,C,확정,,,2026-12-06,서울경제·nate·gokorea 교차
+OECD-2026-12-04-2027-Y,OECD,핵심,EO 2026-2,정기,2026-12-04,2027,연간,전년대비,3.1,https://www.gokorea.kr/news/articleView.html?idxno=888207,,올해 3.8%·내년 3.1%,C,확정,,,2026-12-06,nate·todaykorea 교차
+OECD-2026-12-04-2028-Y,OECD,핵심,EO 2026-2,정기,2026-12-04,2028,연간,전년대비,2.8,https://m.news.nate.com/view/20261204n31228,,"내년 3.1%, 2028년 2.8%",C,확정,,,2026-12-06,g-enews 교차
+SERI-2024-12-01-2025-Y,SERI,핵심,삼성글로벌리서치 경제전망 점검(2024),정기,2024-12-01,2025,연간,전년대비,,https://www.samsungsri.com,,,,해당없음,,,2026-12-06,공개 정기 한국 성장률 전망 미발견(직전 회차 점검 결과 승계)
+SERI-2025-12-01-2026-Y,SERI,핵심,삼성글로벌리서치 경제전망 점검(2025),정기,2025-12-01,2026,연간,전년대비,,https://www.samsungsri.com,,,,해당없음,,,2026-12-06,공개 정기 한국 성장률 전망 미발견(직전 회차 점검 결과 승계)
+SERI-2026-12-01-2027-Y,SERI,핵심,삼성글로벌리서치 경제전망 점검(2026),정기,2026-12-01,2027,연간,전년대비,,https://www.samsungsri.com,,,,해당없음,,,2026-12-06,공개 정기 한국 성장률 전망 미발견(직전 회차 점검 결과 승계)
+WB-2024-01-09-2024-Y,세계은행,핵심,GEP Jan 2024,정기,2024-01-09,2024,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+WB-2024-06-11-2024-Y,세계은행,핵심,GEP Jun 2024,정기,2024-06-11,2024,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+WB-2025-01-16-2025-Y,세계은행,핵심,GEP Jan 2025,정기,2025-01-16,2025,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+WB-2025-06-10-2025-Y,세계은행,핵심,GEP Jun 2025,정기,2025-06-10,2025,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+WB-2026-01-13-2026-Y,세계은행,핵심,GEP Jan 2026,정기,2026-01-13,2026,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+WB-2026-06-09-2026-Y,세계은행,핵심,GEP Jun 2026,정기,2026-06-09,2026,연간,전년대비,,https://www.worldbank.org/en/publication/global-economic-prospects,,,,해당없음,,,2026-12-06,"GEP Table 1.1에 한국 개별 행 없음(고소득국). 2025.6·2026.6판 원문 확인은 직전 회차(2026Q3) 기록 승계, 발표일은 통상 일정 기준"
+BOK-2024-02-22-2024-Y,한국은행,핵심,경제전망보고서(2024.2),수정,2024-02-22,2024,연간,전년대비,2.1,https://www.fnnews.com/news/202402221546477666,,올해 경제성장률 전망치로 2.1%를 제시해 지난해 11월 전망을 유지,C,확정,,,2026-12-06,fnnews+ytn
+BOK-2024-02-22-2025-Y,한국은행,핵심,경제전망보고서(2024.2),수정,2024-02-22,2025,연간,전년대비,2.3,https://www.fnnews.com/news/202402221546477666,,내년 경제성장률도 애초 예상대로 2.3%를 제시,C,확정,,,2026-12-06,fnnews+ytn
+BOK-2024-05-23-2024-Y,한국은행,핵심,경제전망보고서(2024.5),정기,2024-05-23,2024,연간,전년대비,2.5,https://www.nabo.go.kr/board/file/down.do?fid=33318209,,2024년 성장률 전망치를 2.1%에서 2.5%로 0.4%p 상향,B,확정,,,2026-12-06,국회예산정책처 자료
+BOK-2024-05-23-2025-Y,한국은행,핵심,경제전망보고서(2024.5),정기,2024-05-23,2025,연간,전년대비,2.1,https://www.nabo.go.kr/board/file/down.do?fid=33318209,,2025년은 2.3%에서 2.1%로 0.2%p 하향,B,확정,,,2026-12-06,국회예산정책처 자료
+BOK-2024-08-22-2024-Y,한국은행,핵심,경제전망보고서(2024.8),수정,2024-08-22,2024,연간,전년대비,2.4,https://magazine.hankyung.com/business/article/202408228439b,,한은 경제성장률 2.4%로 하향,C,확정,,,2026-12-06,newsis 교차
+BOK-2024-08-22-2025-Y,한국은행,핵심,경제전망보고서(2024.8),수정,2024-08-22,2025,연간,전년대비,2.1,https://www.blockmedia.co.kr/archives/662022,,내년 성장률 전망치를 지난 5월과 같이 2.1%로 제시,C,확정,,,2026-12-06,newsis 2024-11-28 교차
+BOK-2024-11-28-2024-Y,한국은행,핵심,경제전망보고서(2024.11),정기,2024-11-28,2024,연간,전년대비,2.2,https://www.newsis.com/view/NISX20241128_0002976587,,올해 경제성장률 전망치 0.2%p 하향한 2.2%,C,확정,,,2026-12-06,경향 교차
+BOK-2024-11-28-2025-Y,한국은행,핵심,경제전망보고서(2024.11),정기,2024-11-28,2025,연간,전년대비,1.9,https://mobile.newsis.com/view/NISX20241126_0002973783,,내년 GDP 성장률 전망치로 1.9%를 제시,C,확정,,,2026-12-06,zdnet 교차
+BOK-2024-11-28-2026-Y,한국은행,핵심,경제전망보고서(2024.11),정기,2024-11-28,2026,연간,전년대비,1.8,https://biz.newdaily.co.kr/site/data/html/2025/02/25/2025022500128.html,,내년은 1.8%로 유지,C,확정,,,2026-12-06,2025.2 '유지' 표현으로 역산 + 세계일보(2025.11) '1.8%(2024년 11월)로 처음 제시' 교차
+BOK-2025-02-25-2025-Y,한국은행,핵심,경제전망보고서(2025.2),수정,2025-02-25,2025,연간,전년대비,1.5,https://www.hankyung.com/article/2025022587301,,올 성장률 1.5%,C,확정,,,2026-12-06,newsis·Korea Times 교차
+BOK-2025-02-25-2026-Y,한국은행,핵심,경제전망보고서(2025.2),수정,2025-02-25,2026,연간,전년대비,1.8,https://biz.newdaily.co.kr/site/data/html/2025/02/25/2025022500128.html,,내년은 1.8%로 유지,C,확정,,,2026-12-06,복수 보도
+BOK-2025-05-29-2025-Y,한국은행,핵심,경제전망보고서(2025.5),정기,2025-05-29,2025,연간,전년대비,0.8,https://biz.newdaily.co.kr/site/data/html/2025/05/29/2025052900287.html,,2025년 성장률 0.8%로 대폭 하향,C,확정,,,2026-12-06,세계·newsis 교차
+BOK-2025-05-29-2026-Y,한국은행,핵심,경제전망보고서(2025.5),정기,2025-05-29,2026,연간,전년대비,1.6,https://www.newsis.com/view/NISX20250826_0003304359,,내년 성장률 전망치는 5월 전망치 1.6%를 유지,C,확정,,,2026-12-06,8월 '유지' 표현으로 확인
+BOK-2025-08-28-2025-Y,한국은행,핵심,경제전망보고서(2025.8),수정,2025-08-28,2025,연간,전년대비,0.9,https://www.newsis.com/view/NISX20250826_0003304359,,8월 전망 당시 각각 0.9% 1.6%,C,확정,,,2026-12-06,복수 보도
+BOK-2025-08-28-2026-Y,한국은행,핵심,경제전망보고서(2025.8),수정,2025-08-28,2026,연간,전년대비,1.6,https://www.newsis.com/view/NISX20250826_0003304359,,한은 내년 성장률 1.6% 전망,C,확정,,,2026-12-06,복수 보도
+BOK-2025-11-27-2025-Y,한국은행,핵심,경제전망보고서(2025.11),정기,2025-11-27,2025,연간,전년대비,1.0,https://www.newsis.com/view/NISX20251127_0003419907,,GDP 성장률은 올해 1.0% 내년 1.8%,C,확정,,,2026-12-06,newdaily·경향 교차
+BOK-2025-11-27-2026-Y,한국은행,핵심,경제전망보고서(2025.11),정기,2025-11-27,2026,연간,전년대비,1.8,https://www.newsis.com/view/NISX20251127_0003419907,,GDP 성장률은 올해 1.0% 내년 1.8%,C,확정,,,2026-12-06,newdaily·경향 교차
+BOK-2025-11-27-2027-Y,한국은행,핵심,경제전망보고서(2025.11),정기,2025-11-27,2027,연간,전년대비,1.9,https://biz.newdaily.co.kr/site/data/html/2025/11/27/2025112700245.html,,2027년 성장률 1.9% 처음 제시,C,확정,,,2026-12-06,경향 교차
+BOK-2026-02-26-2026-Y,한국은행,핵심,경제전망보고서(2026.2),수정,2026-02-26,2026,연간,전년대비,2.0,https://www.newsis.com/view/NISX20260226_0003528026,,반도체가 끌어올린 성장률 전망…한은 1.8→2%,C,확정,,,2026-12-06,서울신문 교차
+BOK-2026-02-26-2027-Y,한국은행,핵심,경제전망보고서(2026.2),수정,2026-02-26,2027,연간,전년대비,1.8,https://www.newsis.com/view/NISX20260226_0003528026,,2027년 1.9%에서 1.8%로 0.1%p 하향,C,확정,,,2026-12-06,2026.5 보도('1.8%에서 2.1%로') 교차
+BOK-2026-05-28-2026-Y,한국은행,핵심,경제전망보고서(2026.5),정기,2026-05-28,2026,연간,전년대비,2.6,https://www.newsis.com/view/NISX20260528_0003647426,,한은 올해 성장률 전망 2.6%로 상향,C,확정,,,2026-12-06,KDI경제정보센터 교차
+BOK-2026-05-28-2027-Y,한국은행,핵심,경제전망보고서(2026.5),정기,2026-05-28,2027,연간,전년대비,2.1,https://www.newsis.com/view/NISX20260528_0003647426,,내년 성장률 전망치는 1.8%에서 2.1%로 상향,C,확정,,,2026-12-06,2026.8 보도 교차
+BOK-2026-08-27-2026-Y,한국은행,핵심,경제전망보고서(2026.8),수정,2026-08-27,2026,연간,전년대비,3.3,https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11064205&programType=newsDataEng&relate=Y,,"Economic Outlook (August 2026): 3.3% in 2026, 2.9% in 2027",B,확정,,,2026-12-06,한국은행 영문 게시물
+BOK-2026-08-27-2027-Y,한국은행,핵심,경제전망보고서(2026.8),수정,2026-08-27,2027,연간,전년대비,2.9,https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11064205&programType=newsDataEng&relate=Y,,"Economic Outlook (August 2026): 3.3% in 2026, 2.9% in 2027",B,확정,,,2026-12-06,한국은행 영문 게시물
+BOK-2026-11-26-2026-Y,한국은행,핵심,경제전망보고서(2026.11),정기,2026-11-26,2026,연간,전년대비,3.9,https://www.etoday.co.kr/news/view/2653402,,한은 올해 3.9%·내년 4.1% 전망,C,확정,,,2026-12-06,세계일보·파이낸셜뉴스·디지털타임스 교차
+BOK-2026-11-26-2027-Y,한국은행,핵심,경제전망보고서(2026.11),정기,2026-11-26,2027,연간,전년대비,4.1,https://www.dt.co.kr/article/12097350,,한은 내년 성장률 전망 2.9%→4.1% 대폭 상향,C,확정,,,2026-12-06,세계일보·이투데이 교차
+BOK-2026-11-26-2028-Y,한국은행,핵심,경제전망보고서(2026.11),정기,2026-11-26,2028,연간,전년대비,3.0,https://www.segye.com/newsView/20261126510553,,처음 공개한 2028년 성장률 전망치는 3.0%,C,확정,,,2026-12-06,글로벌이코노믹 교차
