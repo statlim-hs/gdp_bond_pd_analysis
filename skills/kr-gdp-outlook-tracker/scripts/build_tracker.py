@@ -163,7 +163,7 @@ def charts(c, out_dir):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     from matplotlib import font_manager
-    for f in ("Malgun Gothic", "AppleGothic", "NanumGothic", "Noto Sans CJK KR"):
+    for f in ("Malgun Gothic", "AppleGothic", "NanumGothic", "Noto Sans CJK KR", "WenQuanYi Zen Hei"):
         if any(f == x.name for x in font_manager.fontManager.ttflist):
             plt.rcParams["font.family"] = f
             break
