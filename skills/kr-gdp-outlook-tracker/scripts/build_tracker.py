@@ -96,7 +96,10 @@ def revisions(c):
 
 
 def quarter_ends(as_of):
-    q = pd.date_range(START, as_of, freq="Q")
+    try:
+        q = pd.date_range(START, as_of, freq="QE")  # pandas >= 2.2
+    except ValueError:
+        q = pd.date_range(START, as_of, freq="Q")
     return list(q) if len(q) and q[-1] == as_of.normalize() else list(q) + [as_of.normalize()]
 
 
@@ -163,7 +166,7 @@ def charts(c, out_dir):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     from matplotlib import font_manager
-    for f in ("Malgun Gothic", "AppleGothic", "NanumGothic", "Noto Sans CJK KR"):
+    for f in ("Malgun Gothic", "AppleGothic", "NanumGothic", "Noto Sans CJK KR", "WenQuanYi Zen Hei"):
         if any(f == x.name for x in font_manager.fontManager.ttflist):
             plt.rcParams["font.family"] = f
             break
