@@ -96,7 +96,10 @@ def revisions(c):
 
 
 def quarter_ends(as_of):
-    q = pd.date_range(START, as_of, freq="Q")
+    try:
+        q = pd.date_range(START, as_of, freq="QE")  # pandas >= 2.2
+    except ValueError:
+        q = pd.date_range(START, as_of, freq="Q")
     return list(q) if len(q) and q[-1] == as_of.normalize() else list(q) + [as_of.normalize()]
 
 
